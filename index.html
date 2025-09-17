@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Resume Analyzer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI Resume Analyzer</h1>
+    <p>Masukkan maklumat ringkas calon dan dapatkan skor kesesuaian jawatan.</p>
+
+    <label for="name">Nama :</label>
+    <input type="text" id="name" placeholder="Contoh: Ahmad">
+
+    <label for="skills">Kemahiran (pisahkan dengan koma):</label>
+    <input type="text" id="skills" placeholder="Python, Excel, Komunikasi">
+
+    <label for="position">Jawatan Dipohon:</label>
+    <input type="text" id="position" placeholder="Contoh: Data Analyst">
+
+    <button onclick="analyzeResume()">Analisis Resume</button>
+
+    <div class="output-box">
+      <h2>Keputusan:</h2>
+      <p id="resultText"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
